@@ -13,6 +13,10 @@ API_KEY = os.getenv("doubao_API_KEY")
 BASE_URL = os.getenv("doubao_BASE_URL")
 MODEL = os.getenv("doubao_NAME")
 
+
+def helloworld():
+    print("hello!world!nice to meet to you!")
+
 # ============================================================
 # 第一部分：工具本体（真正的Python函数，程序执行它）
 # ============================================================
@@ -160,6 +164,7 @@ def run_react_agent(user_query:str,max_round:int = 5):
 
 
 if __name__ == "__main__":
+    helloworld()
     user_query = input("请输入你的问题：")
     answer = run_react_agent(user_query)
     print("\n✅ 最终答案：", answer)
